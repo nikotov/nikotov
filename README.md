@@ -37,7 +37,7 @@ I'm a developer from Ecuador who likes building things that feel fast, clear and
 
 <a href="https://www.githubstats.tech">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.githubstats.tech/api/card?username=nikotov&theme=github-dark&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1">
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.githubstats.tech/api/card?username=nikotov&theme=dracula-blade&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1">
     <img alt="Nicolás's GitHub stats" src="https://www.githubstats.tech/api/card?username=nikotov&theme=github&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1">
   </picture>
 </a>
